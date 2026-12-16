@@ -112,4 +112,3 @@ Additional opportunities could then be evaluated, including automated data extra
 - [Current-State Workflow](./assets/current-state-workflow.jpg)
 - [Future-State Workflow](./assets/future-state-workflow.jpg)
 - [n8n Prototype Workflow](./n8n/renewal-intake-workflow.json) — working prototype covering classification, confidence routing, completeness checks, and human-review paths
-- Loom Demo — coming next
