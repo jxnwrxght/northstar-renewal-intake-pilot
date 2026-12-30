@@ -1,12 +1,12 @@
 # Northstar Advisory — AI-Assisted Renewal Intake Pilot
 
-> **Portfolio case study:** Northstar Advisory Group is a simulated company created to demonstrate AI operations, workflow design, and implementation thinking. The business context, stakeholders, and baseline figures in this repository are simulated for the case study.
+> **Status: Prototype (practice project, not client work).** Northstar Advisory Group is a made-up company I created to practice scoping and building a first AI pilot. The business, people and baseline figures here are invented, and the prototype has only been tested with sample data, so there are no real-world results to report.
 
 ## Overview
 
 Northstar Advisory's renewal intake process relies heavily on manual document review. As renewal volume increases, Account Coordinators spend more time opening submissions, identifying document types, checking whether required documents are present, and following up on incomplete packages.
 
-For this case study, I mapped the current workflow, identified the biggest sources of repetitive work, and designed a focused AI pilot to reduce manual intake effort without trying to automate the entire process at once.
+For this practice project, I mapped the current workflow, identified the biggest sources of repetitive work, and designed a focused AI pilot to reduce manual intake effort without trying to automate the entire process at once.
 
 ## The Problem
 
